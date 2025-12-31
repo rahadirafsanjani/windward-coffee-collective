@@ -9,7 +9,11 @@ RUN npm ci
 RUN npm install -D @sveltejs/adapter-node
 
 COPY . .
-RUN npm run build:docker
+# Use production config for build
+RUN mv svelte.config.js svelte.config.dev.js && \
+    mv svelte.config.prod.js svelte.config.js && \
+    npm run build:docker && \
+    mv svelte.config.dev.js svelte.config.js
 RUN npm prune --production
 
 FROM node:20-alpine

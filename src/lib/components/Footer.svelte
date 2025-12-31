@@ -36,7 +36,7 @@
                     </li>
                     <li>
                         <a
-                            href="#"
+                            href="/cafes"
                             class="hover:text-foreground transition-colors"
                             >Cafés</a
                         >
@@ -56,14 +56,14 @@
                     </li>
                     <li>
                         <a
-                            href="#"
+                            href="/shipping"
                             class="hover:text-foreground transition-colors"
                             >Shipping</a
                         >
                     </li>
                     <li>
                         <a
-                            href="#"
+                            href="/returns"
                             class="hover:text-foreground transition-colors"
                             >Returns</a
                         >

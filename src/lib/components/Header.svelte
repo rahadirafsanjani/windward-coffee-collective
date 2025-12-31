@@ -44,7 +44,7 @@
                 variant="ghost"
                 size="icon"
                 class="md:hidden relative z-[110]"
-                onclick={(e) => {
+                onclick={(e: MouseEvent) => {
                     e.stopPropagation();
                     mobileMenuOpen = !mobileMenuOpen;
                 }}
