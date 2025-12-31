@@ -8,7 +8,7 @@
             <div class="md:col-span-2">
                 <div class="flex items-center gap-2 mb-4">
                     <Coffee class="h-5 w-5" />
-                    <span class="font-semibold text-lg">Windward Coffee Selection</span>
+                    <span class="font-semibold text-lg">Windward Coffee Collective</span>
                 </div>
                 <p class="text-muted-foreground text-sm max-w-md">
                     Specialty coffee roastery committed to quality,
@@ -74,7 +74,7 @@
 
         <div class="mt-12 pt-8 border-t border-border/40">
             <p class="text-sm text-muted-foreground text-center">
-                © 2025 Windward Coffee Selection. All rights reserved.
+                © 2025 Windward Coffee Collective. All rights reserved.
             </p>
         </div>
     </div>

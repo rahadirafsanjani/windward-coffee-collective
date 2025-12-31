@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    /* Windward Coffee Selection Inspired Color Palette */
+    /* Windward Coffee Collective Inspired Color Palette */
     --background: 40 20% 97%; /* Warm cream/off-white */
     --foreground: 25 10% 15%; /* Dark brown/black for text */
     
@@ -76,7 +76,7 @@
 }
 
 @layer components {
-  /* Windward Coffee Selection-style product cards */
+  /* Windward Coffee Collective-style product cards */
   .product-card {
     @apply bg-card rounded-sm overflow-hidden transition-all duration-300;
     @apply hover:shadow-lg;

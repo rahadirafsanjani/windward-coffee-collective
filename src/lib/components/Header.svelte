@@ -84,7 +84,7 @@
         >
             <Coffee class="h-5 w-5" />
             <span class="font-semibold text-lg tracking-tight"
-                >Windward Coffee Selection</span
+                >Windward Coffee Collective</span
             >
         </a>
 
@@ -124,7 +124,7 @@
             >
                 <Sheet.Title class="flex items-center gap-2">
                     <Coffee class="h-5 w-5" />
-                    Windward Coffee Selection
+                    Windward Coffee Collective
                 </Sheet.Title>
             </Motion>
         </Sheet.Header>
